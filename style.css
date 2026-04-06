@@ -1,10 +1,11 @@
 /* Reset and Base Styles */
+/* stylistic details for the website! make changes here*/
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
-
+/*hex codes for colors, https://htmlcolorcodes.com/ */
 :root {
     --primary-color: #2563eb;
     --secondary-color: #1e40af;
